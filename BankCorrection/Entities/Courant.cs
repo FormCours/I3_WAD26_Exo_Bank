@@ -12,6 +12,7 @@ internal class Courant
         // solde += 50; (solde = solde + 50)
         // il va prendre le résultat du calcule solde += 50 (résultat : 150)
         // il va ensuite aller dans le set 
+        //..
         private set
         {
             // value = 150
